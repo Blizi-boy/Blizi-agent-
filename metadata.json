@@ -1,0 +1,6 @@
+{
+  "name": "Blizi Patch",
+  "description": "Patched Blizi WhatsApp assistant package with unified diffs, file downloads, and Termux setup instructions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
